@@ -1,0 +1,873 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Than Thar Moe Oo | Christmas 2026</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap');
+
+:root {
+    --gold: #e6c78c;
+    --red: #a72e42;
+    --cream: #fff1df;
+    --bg: #080b12;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--cream);
+    font-family: 'Outfit', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at 50% 30%, #38202d 0%, transparent 55%),
+        radial-gradient(ellipse at 10% 90%, #172638 0%, transparent 45%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+#snow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 10;
+    overflow: hidden;
+}
+
+.snowflake {
+    position: absolute;
+    top: -20px;
+    color: white;
+    opacity: .7;
+    animation: snowfall linear infinite;
+}
+
+@keyframes snowfall {
+    to {
+        transform: translateY(110vh) translateX(45px);
+    }
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: .45;
+    background-image:
+        radial-gradient(1px 1px at 20% 20%, white, transparent),
+        radial-gradient(2px 2px at 70% 35%, white, transparent),
+        radial-gradient(1px 1px at 40% 80%, white, transparent),
+        radial-gradient(2px 2px at 85% 75%, white, transparent);
+    background-size: 250px 250px;
+}
+
+nav {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #ffffff12;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    color: var(--gold);
+    letter-spacing: 2px;
+}
+
+.nav-text {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #b7a8a0;
+}
+
+section {
+    position: relative;
+    z-index: 1;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    margin: auto;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 11px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+h1, h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400;
+}
+
+h1 {
+    font-size: clamp(45px, 8vw, 82px);
+    line-height: 1.05;
+}
+
+h1 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.jp {
+    color: #d9b98b;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-top: 12px;
+}
+
+.description {
+    color: #b9b0b0;
+    font-size: 14px;
+    line-height: 2;
+    margin: 25px auto;
+    max-width: 500px;
+}
+
+button {
+    font-family: 'Outfit', sans-serif;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.main-btn {
+    border: 1px solid var(--gold);
+    background: linear-gradient(135deg, #a52d42, #672333);
+    color: white;
+    padding: 16px 35px;
+    border-radius: 3px;
+    letter-spacing: 2px;
+    font-size: 12px;
+    margin-top: 20px;
+    box-shadow: 0 5px 30px #a52d4240;
+}
+
+.main-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 40px #a52d4260;
+}
+
+.secondary-btn {
+    border: 1px solid #d5b67e70;
+    color: var(--gold);
+    background: transparent;
+    padding: 13px 25px;
+    margin-top: 20px;
+    letter-spacing: 1px;
+}
+
+.secondary-btn:hover {
+    background: #d5b67e15;
+}
+
+.tree {
+    font-size: 75px;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 0 20px #d5b67e55);
+    animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        filter: drop-shadow(0 0 10px #d5b67e30);
+    }
+    to {
+        filter: drop-shadow(0 0 30px #d5b67e90);
+    }
+}
+
+#surprise, #letter, #question {
+    min-height: 90vh;
+    background: linear-gradient(180deg, transparent, #160d14, transparent);
+}
+
+h2 {
+    font-size: clamp(36px, 6vw, 58px);
+    margin-bottom: 20px;
+}
+
+/* GIFT */
+
+.gift {
+    width: 160px;
+    height: 140px;
+    position: relative;
+    margin: 45px auto;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.gift:hover {
+    transform: scale(1.08);
+}
+
+.gift-box {
+    position: absolute;
+    width: 140px;
+    height: 100px;
+    bottom: 0;
+    left: 10px;
+    background: linear-gradient(135deg, #a92d43, #6e192e);
+    border-radius: 4px;
+    box-shadow: 0 15px 40px #0008;
+}
+
+.gift-box::before {
+    content: "";
+    position: absolute;
+    width: 22px;
+    height: 100%;
+    left: 59px;
+    background: #e5c48c;
+}
+
+.gift-lid {
+    position: absolute;
+    top: 15px;
+    left: 0;
+    width: 160px;
+    height: 30px;
+    background: #bd4051;
+    border-radius: 4px;
+    transition: .6s;
+    z-index: 2;
+}
+
+.gift-lid::before {
+    content: "";
+    position: absolute;
+    width: 22px;
+    height: 30px;
+    left: 69px;
+    background: #e5c48c;
+}
+
+.gift-ribbon {
+    position: absolute;
+    top: -2px;
+    left: 55px;
+    width: 50px;
+    height: 30px;
+    border: 7px solid var(--gold);
+    border-radius: 50%;
+    z-index: 3;
+}
+
+.gift.open .gift-lid {
+    transform: translateY(-55px) rotate(-15deg);
+}
+
+.gift-hint {
+    font-size: 12px;
+    color: var(--gold);
+    letter-spacing: 2px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    50% {
+        opacity: .4;
+    }
+}
+
+/* LETTER */
+
+.letter-card {
+    max-width: 570px;
+    margin: 30px auto;
+    padding: 45px 35px;
+    background: linear-gradient(145deg, #f2e6d3, #d8c3a5);
+    color: #38262a;
+    border-radius: 3px;
+    box-shadow: 0 20px 70px #0008;
+    text-align: left;
+    animation: appear .8s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.letter-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.letter-card p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.letter-card .jp-letter {
+    font-family: 'Outfit', sans-serif;
+    font-size: 13px;
+    line-height: 2;
+    color: #654c4d;
+}
+
+.divider {
+    width: 65px;
+    height: 1px;
+    background: var(--gold);
+    margin: 30px auto;
+}
+
+.signature {
+    text-align: right;
+    margin-top: 30px;
+    color: #8c3745;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    font-style: italic;
+}
+
+/* QUESTION */
+
+.heart {
+    font-size: 55px;
+    margin-bottom: 25px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    50% {
+        transform: scale(1.18);
+    }
+}
+
+.answers {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.yes-btn {
+    background: var(--red);
+    color: white;
+    border: none;
+    padding: 15px 45px;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.no-btn {
+    background: transparent;
+    color: #aaa;
+    border: 1px solid #777;
+    padding: 15px 45px;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.yes-btn:hover {
+    background: #c13c55;
+    transform: translateY(-3px);
+}
+
+.no-btn:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+#answerMessage {
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    line-height: 1.7;
+    margin-top: 35px;
+    min-height: 65px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 20px;
+    border-top: 1px solid #ffffff12;
+    color: #81777a;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+@media(max-width:600px) {
+    nav {
+        padding: 20px 5%;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .nav-text {
+        font-size: 8px;
+    }
+
+    section {
+        padding: 65px 22px;
+    }
+
+    .letter-card {
+        padding: 30px 23px;
+    }
+
+    .letter-card p {
+        font-size: 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="snow"></div>
+<div class="stars"></div>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="logo">✦ A LITTLE SECRET</div>
+    <div class="nav-text">CHRISTMAS 2026</div>
+</nav>
+
+<!-- OPENING SCREEN -->
+
+<section id="home">
+    <div class="container">
+
+        <div class="tree">🎄</div>
+
+        <p class="eyebrow">
+            December 25 · A Special Day
+        </p>
+
+        <h1>
+            A Little Secret,<br>
+            <span>Just for You.</span>
+        </h1>
+
+        <h2 style="color:var(--gold);font-size:27px;margin-top:20px;">
+            Than Thar Moe Oo ♡
+        </h2>
+
+        <p class="jp">
+            あなたにだけ伝えたい、小さな秘密。
+        </p>
+
+        <div class="divider"></div>
+
+        <p class="description">
+            Hey, Than Thar Moe Oo...<br>
+            There is something I've been wanting to tell you.<br>
+            Maybe Christmas is the perfect time.<br>
+            So... I made something just for you.
+        </p>
+
+        <button class="main-btn" onclick="startSurprise()">
+            DISCOVER YOUR SURPRISE ✨
+        </button>
+
+    </div>
+</section>
+
+<!-- CHRISTMAS GIFT -->
+
+<section id="surprise" class="hidden">
+    <div class="container">
+
+        <p class="eyebrow">
+            Something is waiting for you
+        </p>
+
+        <h2>
+            One little gift.
+        </h2>
+
+        <h2 style="color:var(--gold);font-size:30px;">
+            For Than Thar Moe Oo ❤️
+        </h2>
+
+        <p class="jp">
+            小さなプレゼントを用意したよ。
+        </p>
+
+        <p class="description">
+            Not something expensive.<br>
+            Just something made with a little thought.<br>
+            I hope you like it.
+        </p>
+
+        <div class="gift" id="gift" onclick="openGift()">
+            <div class="gift-ribbon"></div>
+            <div class="gift-lid"></div>
+            <div class="gift-box"></div>
+        </div>
+
+        <p class="gift-hint" id="giftHint">
+            ✦ TAP THE GIFT TO OPEN ✦
+        </p>
+
+        <button class="secondary-btn hidden"
+                id="letterBtn"
+                onclick="showLetter()">
+            READ YOUR LETTER 💌
+        </button>
+
+    </div>
+</section>
+
+<!-- SECRET LETTER -->
+
+<section id="letter" class="hidden">
+    <div class="container">
+
+        <p class="eyebrow">
+            A message from my heart
+        </p>
+
+        <h2>
+            Dear Than Thar Moe Oo,
+        </h2>
+
+        <div class="letter-card">
+
+            <h3>Merry Christmas, Than Thar Moe Oo ♡</h3>
+
+            <p>
+                I don't really know how to explain this,
+                but I'm genuinely happy that I got to know you.
+            </p>
+
+            <p>
+                Even the smallest conversations with you
+                can make an ordinary day feel a little special.
+                Sometimes, a simple message from you
+                can make me smile without even realizing it.
+            </p>
+
+            <p>
+                I don't know what the future holds,
+                and I don't want to rush anything.
+                I just wanted you to know that
+                you're someone I'm really glad to have in my life.
+            </p>
+
+            <div class="divider"></div>
+
+            <p class="jp-letter">
+                タンターモーウーへ ♡<br><br>
+
+                あなたと出会えて、本当によかった。<br>
+                何気ない会話でも、あなたと話すと
+                いつもの一日が少し特別に感じる。<br>
+                あなたからの何気ないメッセージで
+                笑顔になることもあるよ。<br><br>
+
+                これからどうなるかは分からないけど、
+                焦らずに、今の気持ちを大切にしたい。<br>
+                私の人生にいてくれてありがとう。
+            </p>
+
+            <div class="divider"></div>
+
+            <p>
+                I hope your Christmas is filled with
+                happiness, warmth, and beautiful moments.
+                You deserve all the beautiful things
+                in this world.
+            </p>
+
+            <p>
+                And maybe... I hope I can be
+                one of those little reasons you smile.
+            </p>
+
+            <p class="signature">
+                With a little warmth,<br>
+                Someone who thinks of you ♡
+            </p>
+
+        </div>
+
+        <button class="main-btn" onclick="showQuestion()">
+            ONE LAST THING... →
+        </button>
+
+    </div>
+</section>
+
+<!-- FINAL QUESTION -->
+
+<section id="question" class="hidden">
+    <div class="container">
+
+        <div class="heart">❤️</div>
+
+        <p class="eyebrow">
+            Before this night ends...
+        </p>
+
+        <h2>
+            Than Thar Moe Oo,
+        </h2>
+
+        <p class="description">
+            I wish we could make more beautiful memories together.
+            Not just this Christmas, but in the days ahead.
+        </p>
+
+        <h2 style="font-size:35px;color:var(--gold);">
+            Will you stay in my story?
+        </h2>
+
+        <p class="jp">
+            これからも一緒に思い出を作ってくれる？
+        </p>
+
+        <div class="answers">
+
+            <button class="yes-btn" onclick="answerYes()">
+                YES ♡
+            </button>
+
+            <button class="no-btn" onclick="answerNo()">
+                NO
+            </button>
+
+        </div>
+
+        <div id="answerMessage"></div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    MADE WITH A LITTLE LOVE & CHRISTMAS MAGIC ✦
+    <br><br>
+    FOR THAN THAR MOE OO
+    <br><br>
+    © 2026 · JUST FOR YOU ❤️
+</footer>
+
+<script>
+
+// ==================================
+// 1. FALLING SNOW ANIMATION
+// ==================================
+
+function createSnow() {
+
+    const snow = document.getElementById("snow");
+
+    for (let i = 0; i < 55; i++) {
+
+        const flake = document.createElement("div");
+
+        flake.className = "snowflake";
+        flake.innerHTML = "❄";
+
+        flake.style.left = Math.random() * 100 + "%";
+
+        flake.style.fontSize =
+            (Math.random() * 10 + 7) + "px";
+
+        flake.style.animationDuration =
+            (Math.random() * 8 + 6) + "s";
+
+        flake.style.animationDelay =
+            (Math.random() * 10) + "s";
+
+        snow.appendChild(flake);
+    }
+}
+
+createSnow();
+
+
+// ==================================
+// 2. SHOW SECTIONS
+// ==================================
+
+function revealSection(id) {
+
+    document.getElementById(id)
+        .classList.remove("hidden");
+
+    setTimeout(() => {
+
+        document.getElementById(id)
+            .scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+
+    }, 100);
+}
+
+
+// ==================================
+// 3. START SURPRISE
+// ==================================
+
+function startSurprise() {
+
+    revealSection("surprise");
+
+}
+
+
+// ==================================
+// 4. OPEN CHRISTMAS GIFT
+// ==================================
+
+let giftOpened = false;
+
+function openGift() {
+
+    if (giftOpened) return;
+
+    giftOpened = true;
+
+    document.getElementById("gift")
+        .classList.add("open");
+
+    document.getElementById("giftHint")
+        .innerHTML = "✨ YOUR SURPRISE IS READY ✨";
+
+    setTimeout(() => {
+
+        document.getElementById("letterBtn")
+            .classList.remove("hidden");
+
+    }, 700);
+
+}
+
+
+// ==================================
+// 5. SHOW LETTER
+// ==================================
+
+function showLetter() {
+
+    revealSection("letter");
+
+}
+
+
+// ==================================
+// 6. SHOW FINAL QUESTION
+// ==================================
+
+function showQuestion() {
+
+    revealSection("question");
+
+}
+
+
+// ==================================
+// 7. YES ANSWER
+// ==================================
+
+function answerYes() {
+
+    document.getElementById("answerMessage")
+        .innerHTML =
+        "♡ You just made my Christmas more special." +
+        "<br>" +
+        "これからもよろしくね。" +
+        "<br>" +
+        "Merry Christmas, Than Thar Moe Oo! 🎄❤️";
+
+    document.querySelector(".answers")
+        .style.display = "none";
+
+}
+
+
+// ==================================
+// 8. NO ANSWER
+// ==================================
+
+let noCount = 0;
+
+function answerNo() {
+
+    noCount++;
+
+    const messages = [
+
+        "Are you sure? 🥺",
+
+        "It's okay... I just wanted to make you smile. ❤️",
+
+        "No pressure. I still wish you happiness. ✨"
+
+    ];
+
+    const index = Math.min(
+        noCount - 1,
+        messages.length - 1
+    );
+
+    document.getElementById("answerMessage")
+        .textContent = messages[index];
+
+}
+
+</script>
+
+</body>
+</html>
